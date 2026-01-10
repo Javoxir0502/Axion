@@ -3,11 +3,10 @@ import { component$ } from '@builder.io/qwik';
 
 export const Loyihalar = component$(() => {
     const projects = [
-        { name: 'AI Platform', img: '/ai-project.jpg', color: 'bg-blue-500', tech: 'Machine Learning' },
-        { name: 'Fintech App', img: '/fintech.jpg', color: 'bg-purple-500', tech: 'Banking UI' },
-        { name: 'Cyber Shield', img: '/security.jpg', color: 'bg-red-500', tech: 'Network Security' },
-        { name: 'AR Vision', img: '/ar.jpg', color: 'bg-cyan-500', tech: 'Augmented Reality' },
-        { name: 'Digital Bank', img: '/bank.jpg', color: 'bg-emerald-500', tech: 'E-commerce' },
+        { name: 'AI Platform', img: 'https://cdn2.iconfinder.com/data/icons/ai-technologies-elasto-font-next/16/AI_--17-1024.png', color: 'bg-blue-500', tech: 'Machine Learning' },
+        { name: 'Fintech App', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Fintech_icon.svg/2048px-Fintech_icon.svg.png', color: 'bg-purple-500', tech: 'Banking UI' },
+        { name: 'AR Vision', img: 'https://cdn.iconfinder.com/data/icons/augmented-reality-virtual-reality-technology/64/vr-05-1024.png', color: 'bg-cyan-500', tech: 'Augmented Reality' },
+        { name: 'Telegram Bot', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Fintech_icon.svg/2048px-Fintech_icon.svg.png', color: 'bg-purple-500', tech: 'Banking UI' },
     ];
 
     return (

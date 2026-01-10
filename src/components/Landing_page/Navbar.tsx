@@ -15,10 +15,10 @@ export const Navbar = component$(() => {
   // Siz aytgan yangi yo'nalishlar bo'yicha linklar
   const navLinks = [
     { name: 'AI Yechimlar', href: '/ai' },
-    { name: 'Telegram Bot', href: '/telegram' },
-    { name: 'AR Texnologiyalar', href: '/ar' },
-    { name: 'Web Dasturlash', href: '/web' },
-    { name: 'Kiberxavfsizlik', href: '/security' },
+    { name: 'Telegram Bot', href: '/Telegram' },
+    { name: 'AR Texnologiyalar', href: '/AR' },
+    { name: 'Web Dasturlash', href: '/Web' },
+    { name: 'Main menu', href: '/' },
   ];
 
   return (

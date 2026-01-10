@@ -17,7 +17,7 @@ export const Footer = component$(() => {
     {
       title: 'Kompaniya',
       links: [
-        { label: 'Biz haqimizda', href: '/about' },
+        { label: 'Biz haqimizda', href: '/Info' },
         { label: 'Karyera', href: '/jobs' },
         { label: 'Yangiliklar', href: '/news' },
         { label: 'Aloqa', href: '/contact' },

@@ -3,9 +3,9 @@ import type { DocumentHead } from "@builder.io/qwik-city";
 import { Navbar } from "../components/Landing_page/Navbar";
 import { Hero } from "../components/Landing_page/Hero";
 import { Footer } from "../components/Landing_page/Footer";
-// eslint-disable-next-line @typescript-eslint/no-unused-vars
-import { TechMarquee } from "../components/Landing_page/Techmarquee";
+import { TechMarquee } from "../components/router-head/Techmarquee";
 import { Loyihalar } from "../components/Landing_page/Loyihalar";
+import { SuperAuraCursor } from "../components/cursor";
 export default component$(() => {
   return (
     <>
@@ -13,6 +13,7 @@ export default component$(() => {
       <Hero />
       <TechMarquee />
       <Loyihalar />
+      <SuperAuraCursor />
       <Footer />
     </>
   );
